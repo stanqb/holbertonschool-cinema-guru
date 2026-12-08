@@ -1,0 +1,144 @@
+/* Cinema Guru palette (Figma) */
+:root {
+  --cg-red: #bb000e;
+  --cg-red-accent: #e31c25;
+  --cg-red-bright: #f31d27;
+  --cg-black: #161616;
+  --cg-background: #222222;
+  --cg-panel: #2c2c2c;
+  --cg-text-dark: #1c1c1c;
+  --cg-white: #ffffff;
+}
+
+/* Input */
+
+.input-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.input-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  font-size: 16px;
+  color: var(--cg-text-dark);
+}
+
+.input-icon {
+  color: var(--cg-red);
+}
+
+.input-field {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 4px;
+  border: none;
+  border-bottom: 2px solid var(--cg-red);
+  outline: none;
+  background-color: transparent;
+  font-family: inherit;
+  font-size: 16px;
+  color: var(--cg-text-dark);
+  transition: border-color 0.2s ease;
+}
+
+.input-field:focus {
+  border-bottom-color: var(--cg-red-accent);
+}
+
+/* SelectInput */
+
+.select-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.select-label {
+  font-size: 16px;
+  color: var(--cg-white);
+}
+
+.select-field {
+  width: 100%;
+  padding: 8px 10px;
+  border: none;
+  border-bottom: 2px solid var(--cg-red-accent);
+  outline: none;
+  background-color: var(--cg-panel);
+  font-family: inherit;
+  font-size: 16px;
+  color: var(--cg-white);
+  cursor: pointer;
+}
+
+.select-field:focus {
+  border-bottom-color: var(--cg-red-bright);
+}
+
+/* Button */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 25px;
+  border: none;
+  outline: none;
+  background-color: var(--cg-red);
+  font-family: inherit;
+  font-size: 16px;
+  color: var(--cg-white);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.button:hover {
+  background-color: var(--cg-red-accent);
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--cg-white);
+  outline-offset: 2px;
+}
+
+.button-icon {
+  font-size: 14px;
+}
+
+/* SearchBar */
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 20px;
+  border-radius: 15px;
+  background-color: var(--cg-panel);
+}
+
+.search-bar-icon {
+  color: var(--cg-white);
+}
+
+.search-bar-input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  font-family: inherit;
+  font-size: 16px;
+  color: var(--cg-white);
+}
+
+.search-bar-input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
